@@ -1,0 +1,8 @@
+torch
+torchvision
+keras>=3.12
+tensorflow>=2.20
+numpy
+matplotlib
+notebook
+marimo
