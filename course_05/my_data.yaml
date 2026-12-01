@@ -1,0 +1,12 @@
+# Example dataset config for YOLO. Folder layout:
+#   my_dataset/
+#     images/train/  img1.jpg ...      labels/train/  img1.txt ...
+#     images/val/    img9.jpg ...      labels/val/    img9.txt ...
+# Each .txt has one line per object:  class_id  x_center  y_center  width  height
+# (all 4 numbers between 0 and 1, relative to the image size), e.g.:  0 0.51 0.43 0.20 0.35
+path: my_dataset
+train: images/train
+val: images/val
+names:
+  0: helmet
+  1: person
